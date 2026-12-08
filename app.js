@@ -135,6 +135,7 @@ function home() {
             ${n ? `<em class="bar"><u style="width:${pct}%"></u></em>` : ''}</button>`;
         }).join('')}
       </div>
+      <p class="tip">Luau Learn is free. <a href="https://ko-fi.com/dvxs21" target="_blank" rel="noopener">Support it on Ko-fi</a></p>
       <p class="ver">Luau Learn phone v${VERSION}</p>
     </div>`;
   $('me').onclick = profile;
